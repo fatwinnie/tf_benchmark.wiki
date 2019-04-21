@@ -17,7 +17,6 @@ sudo reboot ＃安裝完要重新開機
 # 2. Install Docker
 [Ｇet Dcoker CE](https://docs.docker.com/install/linux/docker-ce/ubuntu/) for Ubuntu
 ### 2-1. Set Up The Repository
-詳細安裝步驟參考[官網](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
 ```
 ＃Update the apt package index
 sudo apt-get update
