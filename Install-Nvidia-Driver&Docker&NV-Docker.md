@@ -52,9 +52,10 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io
 #執行Hello World容器來測試Docker CE有無安裝成功
 sudo docker run hello-world  
 
-#將目前的Linux使用者加至「docker」群組內,之後指令就不用加sudo
+#不是root的用户，可以把自己加至「docker」群組內。下面的命令可以讓没有root權限的用户使用Docker
+#之後指令就不用加sudo
 sudo usermod -aG docker $USER  
-#設定完後重新啟動
+#設定完後重新啟動才會生效
 sudo reboot 
 ```
 # 3. Install NVIDIA Docker 2
